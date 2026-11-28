@@ -1,0 +1,9 @@
+img {
+    height: 150px;
+    width: 150px;
+}
+*{color: darkblue;}
+h2 {color: green;}
+.highlight {color: orange;}
+#main-title {color: red;}
+a[draggable="false"] {color: purple;}
